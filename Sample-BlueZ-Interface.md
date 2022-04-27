@@ -6,6 +6,7 @@ Sample generated code
 
 Generated via
 ```
+$ dotnet dbus list objects --bus system --service org.bluez
 $ dotnet dbus codegen --bus system --service org.bluez
 ```
 
