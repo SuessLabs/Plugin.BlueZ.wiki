@@ -4,6 +4,13 @@ Sample generated code
 * BlueZ: v5.53
 * Tmds.DBus: v0.10.1
 
+Generated via
+```
+$ dotnet dbus codegen --bus system --service org.bluez
+```
+
+## Bluez.DBus.cs
+
 ```cs
 using System;
 using System.Collections.Generic;
