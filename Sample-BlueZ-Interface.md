@@ -4,13 +4,16 @@ Sample generated code
 * BlueZ: v5.53
 * Tmds.DBus: v0.10.1
 
-Generated via
-```
+Generated via:
+
+```bash
 $ dotnet dbus list objects --bus system --service org.bluez
 $ dotnet dbus codegen --bus system --service org.bluez
 ```
 
 ## Bluez.DBus.cs
+
+Note, if you are not connected to a device while generating you will have missing interfaces such as, `IGattCharacteristic1` or `IMediaControl1`.
 
 ```cs
 using System;
