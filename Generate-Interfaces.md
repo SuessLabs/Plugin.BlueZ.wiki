@@ -60,6 +60,15 @@ $ dotnet restore
 $ dotnet tool install -g Tmds.DBus.Tool
 ```
 
+### Upgrading Tmds.DBus
+
+If you receive an error `Tool 'tmds.dbus.tool' is already installed.`, validate that you have the correct version of the tool that you're targeting.
+
+1. Go to your DotNet installation's `.store` folder - `/.dotnet/tools/.store/tmds.dbus.tool`
+2. Validate the version
+3. To [update](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-update), `dotnet tool update -g Tmds.DBus.Tool`
+
+
 ## Validation
 
 ### Listing Services
