@@ -10,7 +10,7 @@ Skip ahead to the **Generate Interfaces** section, if you already have it instal
 
 The following actions were tested against [Ubuntu v20.04 LTS](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu#2004-). Please note, NET Core 3.1 or NET 6 is required for this step.
 
-Verify that .NET 3.1 or 6.0 is installed.
+Verify that .NET 3.1, 5.0, or 6.0 is installed.
 
 ```
 $ dotnet --list-sdk
@@ -22,7 +22,7 @@ If the required SDK it's not installed, continue. Referenced by [Install the SDK
 $ sudo apt-get update; \
   sudo apt-get install -y apt-transport-https && \
   sudo apt-get update && \
-  sudo apt-get install -y dotnet-sdk-3.1
+  sudo apt-get install -y dotnet-sdk-5.0
 ```
 
 After installation, validate it again.
