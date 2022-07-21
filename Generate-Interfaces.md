@@ -4,6 +4,13 @@ Generating interfaces with Tmds.DBus v0.10.1.
 
 Skip ahead to the **Generate Interfaces** section, if you already have it installed.
 
+## TL;DR
+
+```bash
+$ dotnet tool install -g Tmds.DBus.Tool
+$ dotnet dbus codegen --bus system --service org.bluez
+```
+
 ## Install Tmds.DBus.Tool
 
 ### .NET Prerequisites
@@ -48,7 +55,7 @@ Add a reference to `Tmds.DBus` in the `GenBluez.csproj`
     <TargetFramework>net5.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Tmds.DBus" Version="0.10.1" />
+    <PackageReference Include="Tmds.DBus" Version="0.11.0" />
   </ItemGroup>
 </Project>
 ```
@@ -62,7 +69,9 @@ $ dotnet tool install -g Tmds.DBus.Tool
 
 ### Upgrading Tmds.DBus
 
-If you receive an error `Tool 'tmds.dbus.tool' is already installed.`, validate that you have the correct version of the tool that you're targeting.
+Did you receive error, `Tool 'tmds.dbus.tool' is already installed.`?
+
+Simply, validate your version installed and upgrade if necessary.
 
 1. Go to your DotNet installation's `.store` folder - `/.dotnet/tools/.store/tmds.dbus.tool`
 2. Validate the version
@@ -73,13 +82,13 @@ If you receive an error `Tool 'tmds.dbus.tool' is already installed.`, validate 
 
 ### Listing Services
 
-To list services normally you would execute. Note, if you get an `Unhandled exception`, continue to the next step.
+List available DBus services
 
 ```bash
-dotnet dbus list service
+dotnet dbus list services
 ```
 
-However, BlueZ is a system service, which is referenced in `/usr/share/dbus-1/system-service` as `org.bluez.service`. To uncover all other system services you can execute one of the following:
+BlueZ is a system service, which is referenced in `/usr/share/dbus-1/system-service` as `org.bluez.service`. To uncover all other system services you can execute one of the following:
 
 ```bash
 dotnet dbus list services --bus system
