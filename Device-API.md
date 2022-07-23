@@ -1,10 +1,10 @@
+```
 BlueZ D-Bus Device API description
 **********************************
 
 
 Device hierarchy
 ================
-
 Service		org.bluez
 Interface	org.bluez.Device1
 Object path	[variable prefix]/{hci0,hci1,...}/dev_XX_XX_XX_XX_XX_XX
@@ -281,3 +281,4 @@ Properties	string Address [readonly]
 			Example:
 				<Transport Discovery> <Organization Flags...>
 				0x26                   0x01         0x01...
+```
